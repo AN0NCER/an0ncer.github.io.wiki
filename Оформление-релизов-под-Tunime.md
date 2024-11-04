@@ -85,6 +85,13 @@
 | ------------- | ------------- |
 | ![image](https://github.com/user-attachments/assets/6ad7fadd-67d5-4dcb-905b-da8333bb8ef9)  | ![image](https://github.com/user-attachments/assets/6216c1de-b0e9-463f-8d66-3251fb4252f6) |
 
+```
+<!-- #swiper -->
+     <!--video:https://i.imgur.com/l9S7SR5.mp4:"Выбор тегов для просмотра версий":#-->
+     <!--video:https://i.imgur.com/riI4vSG.mp4:"Созданный в Бездне: Рассвет глубокой души":watch.html?id=36862-->
+<!-- #endswiper -->
+```
+
 > [!TIP]
 > Создает только разметку для `swiperjs`. Тестировался только с 1 слайдером. Имеет следующие типы данных в слайдере:
 
